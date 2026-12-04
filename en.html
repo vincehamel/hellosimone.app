@@ -2,6 +2,7 @@
 <html lang="en-CA">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.web3forms.com https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Simone | Management software for service SMBs</title>
 <meta name="description" content="Simone brings time, expenses, billing, payments, banking, accounting and client profitability into one bilingual system, built in Quebec by a CFO.">
@@ -17,6 +18,7 @@
 <meta property="og:title" content="Simone | Management software for service SMBs"><meta property="og:description" content="Simone brings time, expenses, billing, payments, banking, accounting and client profitability into one bilingual system, built in Quebec by a CFO.">
 <meta property="og:image" content="https://hellosimone.app/og-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Simone, management software for service SMBs: profitability by client screen">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Simone | Management software for service SMBs"><meta name="twitter:description" content="Simone brings time, expenses, billing, payments, banking, accounting and client profitability into one bilingual system, built in Quebec by a CFO."><meta name="twitter:image" content="https://hellosimone.app/og-en.jpg">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:"Nunito";font-weight:500;font-display:swap;src:url(/fonts/nunito-500.woff2) format("woff2")}
@@ -71,14 +73,31 @@ img{max-width:100%;height:auto;display:block}h1,h2,h3{margin:0;font-weight:800;l
 .err-txt{font-size:.85rem;color:#FFB3A3}.form [aria-invalid="true"]{border-color:#FFB3A3}.row{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:1rem}.note{font-size:.88rem;color:#CFE2E3}.note a{color:#CFE2E3}
 .form-msg{grid-column:1/-1;padding:.7rem .9rem;border-radius:8px;background:rgba(95,179,184,.18)}.form-msg:empty{display:none}.form-msg.is-error{background:rgba(232,115,90,.18);color:#FFB3A3}.hp{display:none!important}[hidden]{display:none!important}.btn[disabled]{opacity:.6}
 @media (max-width:56rem){.demo .wrap{grid-template-columns:1fr}}@media (max-width:34rem){.form{grid-template-columns:1fr}}
-footer{background:var(--deep);color:#A9C3C4;border-top:1px solid rgba(255,255,255,.1);font-size:.9rem}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 2rem;padding-block:1.6rem}footer a{color:#CFE2E3;text-underline-offset:3px}footer ul{display:flex;gap:1.25rem;flex-wrap:wrap}</style>
+footer{background:var(--deep);color:#A9C3C4;border-top:1px solid rgba(255,255,255,.1);font-size:.9rem}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 2rem;padding-block:1.6rem}footer a{color:#CFE2E3;text-underline-offset:3px}footer ul{display:flex;gap:1.25rem;flex-wrap:wrap}.menu{display:none;position:relative}
+.menu summary{list-style:none;cursor:pointer;width:2.75rem;height:2.75rem;display:grid;place-items:center;border:1px solid rgba(255,255,255,.45);border-radius:999px}
+.menu summary::-webkit-details-marker{display:none}
+.burger,.burger::before,.burger::after{display:block;width:1.1rem;height:2px;background:#fff;border-radius:2px}
+.burger{position:relative}
+.burger::before,.burger::after{content:"";position:absolute;left:0}
+.burger::before{top:-6px}.burger::after{top:6px}
+.menu[open] .burger{background:transparent}
+.menu[open] .burger::before{top:0;transform:rotate(45deg)}
+.menu[open] .burger::after{top:0;transform:rotate(-45deg)}
+.menu-panel{position:absolute;right:0;top:calc(100% + .6rem);min-width:13rem;background:var(--deep);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:.4rem 0;box-shadow:0 20px 40px rgba(0,0,0,.35);display:flex;flex-direction:column}
+.top nav .menu-panel a{display:block;padding:.8rem 1.2rem;opacity:1;font-size:1rem}
+.top nav .menu-panel a:hover{background:rgba(255,255,255,.06)}
+.menu-panel .menu-lang{border-top:1px solid rgba(255,255,255,.15);margin-top:.3rem}
+@media (max-width:56rem){.menu{display:block}.top nav>.lang{display:none}}
+@media (max-width:22.5rem){.top .btn{padding:.5rem .7rem;font-size:.85rem}.top nav{gap:.5rem}}
+footer a{display:inline-block;padding-block:.35rem}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hellosimone.app/#website", "url": "https://hellosimone.app/", "name": "Simone", "inLanguage": ["fr-CA", "en-CA"], "publisher": {"@id": "https://vincenthamel.com/#practice"}}, {"@type": "WebPage", "@id": "https://hellosimone.app/en#page", "url": "https://hellosimone.app/en", "name": "Simone | Management software for service SMBs", "description": "Simone brings time, expenses, billing, payments, banking, accounting and client profitability into one bilingual system, built in Quebec by a CFO.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://hellosimone.app/#website"}, "about": {"@id": "https://hellosimone.app/#simone"}, "primaryImageOfPage": "https://hellosimone.app/og-en.jpg", "dateModified": "2026-11-13"}, {"@type": "SoftwareApplication", "@id": "https://hellosimone.app/#simone", "name": "Simone", "url": "https://hellosimone.app/", "applicationCategory": "BusinessApplication", "applicationSubCategory": "ERP, accounting, time tracking, expense management", "operatingSystem": "Web, iOS, Android (navigateur / browser)", "inLanguage": ["fr-CA", "en-CA"], "description": "Simone brings time, expenses, billing, payments, banking, accounting and client profitability into one bilingual system, built in Quebec by a CFO.", "featureList": ["Hours entered in seconds", "Snap the receipt and you're done", "The true margin on every client", "All your reports in one place", "Turn on only what you need", "Time: Timesheets, calendar, approvals.", "Expenses: AI-read receipts, mileage, per diem.", "Billing: Rate cards, projects, client language.", "Profitability: Margin by client and project.", "Payments: Payment runs, bank files.", "Banking: Statements, matching, signed reconciliations.", "Accounting: General ledger, entries, financial statements.", "Controls: Approvals, role-based access, audit log."], "screenshot": ["https://hellosimone.app/img/accueil-en.webp", "https://hellosimone.app/img/heures-en.webp", "https://hellosimone.app/img/depenses-en.webp", "https://hellosimone.app/img/rentabilite-en.webp", "https://hellosimone.app/img/rapports-en.webp", "https://hellosimone.app/img/fonctions-en.webp"], "image": "https://hellosimone.app/og-en.jpg", "countriesSupported": "CA", "author": {"@id": "https://vincenthamel.com/#vincent-hamel"}, "publisher": {"@id": "https://vincenthamel.com/#practice"}, "sameAs": ["https://vincenthamel.com/simone"]}, {"@type": "Person", "@id": "https://vincenthamel.com/#vincent-hamel", "name": "Vincent Hamel", "honorificSuffix": "CPA", "jobTitle": "CFO", "url": "https://vincenthamel.com/", "sameAs": ["https://www.linkedin.com/in/vhamel"]}, {"@type": "ProfessionalService", "@id": "https://vincenthamel.com/#practice", "name": "Vincent Hamel, CPA", "url": "https://vincenthamel.com/", "address": {"@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA"}}, {"@type": "FAQPage", "@id": "https://hellosimone.app/en#faq", "inLanguage": "en-CA", "mainEntity": [{"@type": "Question", "name": "Do I have to switch accounting software?", "acceptedAnswer": {"@type": "Answer", "text": "No. Simone can run your full accounting or work alongside your current software. We choose together based on your situation."}}, {"@type": "Question", "name": "Who is it for?", "acceptedAnswer": {"@type": "Answer", "text": "Service SMBs that sell time or projects: agencies, studios, professional services firms, consultants. From one person to a team of about a hundred."}}, {"@type": "Question", "name": "Is my data protected?", "acceptedAnswer": {"@type": "Answer", "text": "Each company has its own isolated environment. Two-factor sign-in, bank details encrypted and always masked, and every action logged."}}, {"@type": "Question", "name": "Does it work on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Hours, expenses and approvals work on a phone as well as on a computer, with no app to install."}}, {"@type": "Question", "name": "How much does Simone cost?", "acceptedAnswer": {"@type": "Answer", "text": "Pricing depends on team size and the modules you turn on. It is presented in the demo, along with setup."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#contenu">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="/en" aria-label="Simone"><svg class="lun" viewBox="0 0 132 64" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><circle cx="32" cy="34" r="24"/><circle cx="100" cy="34" r="24"/><path d="M56 30 Q66 20 76 30"/></g></svg><b>simone</b></a>
-  <nav aria-label="Navigation"><a class="nl" href="#modules">Modules</a><a class="nl" href="#ia">AI assistant</a><a class="nl" href="#difference">Why Simone</a><a class="nl" href="#faq">FAQ</a><a class="btn btn-c" href="#demo">Request a demo</a><a class="lang" href="/" hreflang="fr-CA" lang="fr-CA">FR<span class="vh"> Version française</span></a></nav>
+  <nav aria-label="Navigation"><a class="nl" href="#modules">Modules</a><a class="nl" href="#ia">AI assistant</a><a class="nl" href="#difference">Why Simone</a><a class="nl" href="#faq">FAQ</a><a class="btn btn-c" href="#demo">Request a demo</a><a class="lang" href="/" hreflang="fr-CA" lang="fr-CA">FR<span class="vh"> Version française</span></a><details class="menu"><summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary><div class="menu-panel"><a href="#modules">Modules</a><a href="#ia">AI assistant</a><a href="#difference">Why Simone</a><a href="#faq">FAQ</a><a class="menu-lang" href="/" hreflang="fr-CA" lang="fr-CA">Français</a></div></details></nav>
 </div></header>
 <main id="contenu" tabindex="-1">
   <section class="hero" aria-labelledby="t-hero"><div class="wrap">
@@ -148,15 +167,7 @@ footer{background:var(--deep);color:#A9C3C4;border-top:1px solid rgba(255,255,25
   <p>© 2026 · Simone<sup>™</sup> is a trademark. Designed by <a href="https://vincenthamel.com/en">Vincent Hamel, CPA</a></p>
   <ul><li><a href="https://vincenthamel.com/privacy">Privacy policy</a></li><li><a href="/" lang="fr-CA">Version française</a></li></ul>
 </div></footer>
-<script>!function(){var f=document.getElementById("demo-form");if(!f)return;var en=document.documentElement.lang.indexOf("en")===0,m=document.getElementById("form-msg"),b=f.querySelector('button[type="submit"]'),busy=!1;
-function t(a,c){return en?c:a}function say(x,e){m.className="form-msg"+(e?" is-error":"");m.textContent=x}
-var F=[["f-name","e-name",function(v){return v.length>0}],["f-email","e-email",function(v){return/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)}],["f-msg","e-msg",function(v){return v.length>0}]];
-function check(){var first=null;F.forEach(function(x){var el=document.getElementById(x[0]),ok=x[2](el.value.trim());el.setAttribute("aria-invalid",ok?"false":"true");document.getElementById(x[1]).hidden=ok;if(!ok&&!first)first=el});return first}
-f.addEventListener("submit",function(e){e.preventDefault();if(busy)return;var bad=check();if(bad){say(t("Veuillez corriger les champs indiqués.","Please correct the highlighted fields."),!0);bad.focus();return}if(f.botcheck.checked)return;
-busy=!0;b.disabled=!0;say(t("Envoi en cours…","Sending…"),!1);
-fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:"0f991c49-a268-4c77-bc40-a5a13c97e009",subject:"hellosimone.app · "+f.size.value,from_name:"hellosimone.app",name:f.name.value.trim(),email:f.email.value.trim(),company:f.company.value.trim(),taille:f.size.value,message:f.message.value.trim(),language:en?"English":"Français",botcheck:!1})})
-.then(function(r){return r.json()}).then(function(r){if(!r||!r.success)throw 0;f.reset();say(t("Merci! Votre demande est envoyée. Je vous réponds rapidement.","Thank you! Your request has been sent. I will get back to you shortly."),!1)})
-.catch(function(){say(t("L'envoi n'a pas fonctionné. Réessayez dans un moment.","The message could not be sent. Please try again in a moment."),!0)}).then(function(){busy=!1;b.disabled=!1})})}();</script>
+<script src="/site.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a85ac1d59c2b47599ea63ec58b259add"}'></script>
 </body>
 </html>

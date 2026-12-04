@@ -1,0 +1,4 @@
+Contact: https://hellosimone.app/#demo
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: fr, en
+Canonical: https://hellosimone.app/.well-known/security.txt

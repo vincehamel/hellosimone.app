@@ -12,17 +12,24 @@ Simone (Simone™ / Simone^MC) is a trademark. Website: https://hellosimone.app/
 ## Modules
 - Time: timesheets, Friday reminder, hours suggested from the calendar (Google, Outlook), one-click approval.
 - Expenses: receipt photo or email, read automatically by AI (amount, taxes, vendor); mileage, per diem, reimbursement prepared with payroll.
-- Billing: dated rate cards, projects, freelancers, invoices in the client's language, wire and Interac.
+- Clients and CRM: client records, follow-ups, opportunity pipeline, linked to billing.
+- Proposals: templates, sending and built-in e-signature.
+- Billing: dated rate cards, projects, freelancers, fixed monthly fees, invoices in the client's language, wire and Interac, overdue reminders drafted for you to send.
 - Profitability: true margin by client and project using the fully loaded hourly cost (salary, benefits, overhead); custom reports; Excel and PDF.
-- Vendor payments: approved payment runs and bank files.
-- Banking: statement import (OFX, QFX, CSV), suggested matching, rules, signed reconciliation.
-- Accounting: general ledger, recurring entries, balance sheet and income statement with comparatives. Simone can also work alongside existing accounting software.
+- Vendor payments: vendor invoices read automatically, approved payment runs and bank files.
+- Banking: statement import (OFX, QFX, CSV) or by email, suggested matching, rules, signed reconciliation.
+- Accounting: general ledger, recurring entries, balance sheet and income statement with comparatives.
 - Controls: approval workflows, adjustable segregation of duties, tamper-proof audit log, two-factor sign-in, role-based access.
-- Coming soon: CRM and client records, proposals and e-signature, GST and QST returns.
+- Taxes: GST and QST returns prepared and checked by Simone; a person files the return.
+- Month-end: everything left to do to close the month, on one screen.
+- Three profiles: Solo, Team, Enterprise.
+- Coming soon: agents that work in the client's own accounting software (Zoho first); import from QuickBooks, Sage and Xero.
 
 ## AI assistant
 - Three autonomy levels fixed per task: "I handle it" (reminders, checks, reports), "I prepare, you approve" (anything involving money, a client or an official document), "I help you" (variances, forecasts, board packs).
-- An agent never pays or transfers money, never contacts a client without approval, never changes an issued invoice, bank details or a closed month, and never sees more than its user.
+- "Ask Simone": a conversation thread; Simone keeps context, asks questions and flags what needs attention.
+- Learned habits: at the third identical action, Simone offers to always do it; once approved, she handles it within an amount limit set by the user, with a summary and an Undo button.
+- An agent never pays or transfers money, never contacts a client without approval, never changes an issued invoice, bank details or a closed month, never files a return or closes a month, and never sees more than its user.
 
 ## Security
 - Each company has its own isolated environment; bank details encrypted and always masked; every action logged.
